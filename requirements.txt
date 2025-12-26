@@ -1,0 +1,9 @@
+selenium
+webdriver-manager
+python-dotenv
+groq
+gspread
+google-auth
+oauth2client
+#difflib
+requests
